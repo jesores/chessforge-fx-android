@@ -1,0 +1,40 @@
+# Maven y GluonFX (clases, native-image, APK/AAB en target/gluonfx/)
+target/
+dependency-reduced-pom.xml
+pom.xml.versionsBackup
+
+# Android / Gradle y firmas (nunca subir keystores)
+.gradle/
+build/
+local.properties
+keystore.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Java / JVM / Logs
+*.class
+*.log
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# IDEs y editores
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+nbactions.xml
+nb-configuration.xml
+
+# Temporales y sistema operativo
+*~
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db

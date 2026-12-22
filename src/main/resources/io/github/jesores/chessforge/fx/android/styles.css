@@ -1,0 +1,401 @@
+.main-view {
+    -app-bg: -color-bg-default;
+    -app-surface: -color-bg-subtle;
+    -app-border: -color-border-muted;
+    -app-fg: -color-fg-default;
+    -app-fg-muted: -color-fg-muted;
+    -app-hover: -color-neutral-subtle;
+    -app-accent: -color-accent-fg;
+    -app-indicator-bg: -color-accent-subtle;
+    -fx-background-color: -app-bg;
+}
+
+.main-view.theme-dark,
+.main-view.theme-light {
+    -fx-background-color: -app-bg;
+}
+
+.main-view-content {
+    -fx-background-color: transparent;
+}
+
+/*
+ * Barra de navegación inferior estilo Material 3.
+ * Compatible con temas claros/oscuros de AtlantaFX base, Modena y Caspian.
+ * Ajusta el cuarto valor de -fx-padding para reservar espacio a la barra de gestos en Android.
+ */
+.bottom-nav-bar {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 6 4 12 4;
+    -fx-spacing: 2;
+    -fx-alignment: center;
+}
+
+.bottom-nav-item {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 12;
+    -fx-border-color: transparent;
+    -fx-border-radius: 12;
+    -fx-padding: 4 6 4 6;
+    -fx-graphic-text-gap: 4;
+    -fx-font-size: 0.78em;
+    -fx-text-fill: -app-fg-muted;
+    -fx-cursor: hand;
+}
+
+.bottom-nav-item:hover {
+    -fx-background-color: -app-hover;
+}
+
+.bottom-nav-item:focused {
+    -fx-border-color: -app-accent;
+    -fx-border-width: 1.5;
+}
+
+.bottom-nav-indicator {
+    -fx-min-width: 52;
+    -fx-pref-width: 52;
+    -fx-min-height: 28;
+    -fx-pref-height: 28;
+    -fx-background-color: transparent;
+    -fx-background-radius: 14;
+    -fx-alignment: center;
+}
+
+.ikonli-font-icon {
+    -fx-fill: -app-fg;
+}
+
+.bottom-nav-item .ikonli-font-icon {
+    -fx-fill: -app-fg-muted;
+    -fx-icon-color: -app-fg-muted;
+}
+
+.bottom-nav-item:selected {
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-accent;
+}
+
+.bottom-nav-item:selected .bottom-nav-indicator {
+    -fx-background-color: -app-indicator-bg;
+}
+
+.bottom-nav-item:selected .ikonli-font-icon {
+    -fx-fill: -app-accent;
+    -fx-icon-color: -app-accent;
+}
+
+/* Vistas secundarias y ajustes */
+.settings-scroll,
+.settings-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.section-view {
+    -fx-background-color: transparent;
+}
+
+.section-title {
+    -fx-font-size: 1.28em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-fg;
+}
+
+.section-subtitle,
+.section-label {
+    -fx-font-size: 0.93em;
+    -fx-text-fill: -app-fg-muted;
+}
+
+.settings-group {
+    -fx-background-color: -app-surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -app-border;
+    -fx-border-radius: 12;
+    -fx-padding: 12;
+}
+
+.settings-icon-preview,
+.settings-icon-preview .ikonli-font-icon {
+    -fx-fill: -app-accent;
+    -fx-icon-color: -app-accent;
+}
+
+.settings-font-preview {
+    -fx-font-size: 1.15em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-accent;
+}
+
+.settings-status {
+    -fx-font-size: 0.86em;
+    -fx-text-fill: -app-accent;
+}
+
+.section-action-button {
+    -fx-padding: 10 14 10 14;
+    -fx-font-size: 0.93em;
+    -fx-cursor: hand;
+}
+
+.section-action-button .ikonli-font-icon {
+    -fx-fill: -app-fg;
+    -fx-icon-color: -app-fg;
+}
+
+.moves-list {
+    -fx-background-color: transparent;
+}
+
+/* Táctica HUD y botón principal */
+.tactic-hud {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-padding: 8 12 8 12;
+}
+
+.tactic-hud.tactic-hud-vertical {
+    -fx-border-width: 0;
+}
+
+.tactic-hud.tactic-hud-horizontal {
+    -fx-border-width: 0;
+    -fx-padding: 12;
+}
+
+.tactic-hud-title {
+    -fx-font-size: 0.93em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-fg;
+}
+
+.tactic-hud-progress {
+    -fx-font-size: 0.86em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-accent;
+}
+
+.tactic-hud-timer {
+    -fx-font-size: 0.86em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-fg;
+}
+
+.tactic-hud-timer-icon,
+.tactic-hud-timer-icon .ikonli-font-icon {
+    -fx-fill: -app-fg-muted;
+    -fx-icon-color: -app-fg-muted;
+}
+
+.tactic-hud-message {
+    -fx-font-size: 0.86em;
+    -fx-text-fill: -app-fg-muted;
+}
+
+.tactic-hud-message.tactic-ok {
+    -fx-text-fill: #2ecc71;
+    -fx-font-weight: bold;
+}
+
+.tactic-hud-message.tactic-error {
+    -fx-text-fill: #e74c3c;
+    -fx-font-weight: bold;
+}
+
+.tactic-hud-hint {
+    -fx-font-size: 0.86em;
+    -fx-text-fill: -app-accent;
+}
+
+.tactic-hud-button {
+    -fx-padding: 4 8 4 8;
+    -fx-font-size: 0.78em;
+    -fx-cursor: hand;
+}
+
+.tactic-hud-button .ikonli-font-icon {
+    -fx-fill: -app-fg;
+    -fx-icon-color: -app-fg;
+}
+
+.tactic-start-button {
+    -fx-font-weight: bold;
+}
+
+/* Barra superior del tablero (timer, contador y acciones de táctica) */
+.board-top-bar {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 4 10 4 12;
+}
+
+.board-top-action-button {
+    -fx-padding: 6;
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.board-top-action-button:hover {
+    -fx-background-color: -app-hover;
+}
+
+.board-top-action-button .ikonli-font-icon {
+    -fx-fill: -app-fg;
+    -fx-icon-color: -app-fg;
+}
+
+/* Barra de navegación de jugadas (<< < > >>) */
+.move-nav-bar {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 4 12 4 12;
+}
+
+.move-nav-button {
+    -fx-padding: 6 10 6 10;
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.move-nav-button:hover {
+    -fx-background-color: -app-hover;
+}
+
+.move-nav-button .ikonli-font-icon {
+    -fx-fill: -app-fg;
+    -fx-icon-color: -app-fg;
+}
+
+/* Modo análisis con motor UCI/OEX en Tablero */
+.analysis-top-bar {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 6 10 6 12;
+}
+
+.analysis-status {
+    -fx-font-size: 0.86em;
+    -fx-text-fill: -app-fg-muted;
+}
+
+.analysis-toggle-button {
+    -fx-padding: 5 10 5 10;
+    -fx-font-size: 0.86em;
+    -fx-cursor: hand;
+}
+
+.analysis-toggle-button .ikonli-font-icon {
+    -fx-fill: -app-fg;
+    -fx-icon-color: -app-fg;
+}
+
+.analysis-lines-panel {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+    -fx-padding: 4 6 4 6;
+}
+
+.analysis-lines-list {
+    -fx-background-color: transparent;
+}
+
+.analysis-eval {
+    -fx-font-size: 0.86em;
+    -fx-font-weight: bold;
+    -fx-text-fill: -app-accent;
+}
+
+.analysis-depth {
+    -fx-font-size: 0.80em;
+    -fx-text-fill: -app-fg-muted;
+}
+
+.analysis-pv {
+    -fx-font-size: 0.82em;
+    -fx-text-fill: -app-fg;
+}
+
+/* SplitPane adaptable y tirador táctil para Android / escritorio */
+.split-pane,
+.board-split-pane {
+    -fx-background-color: -app-bg;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-box-border: transparent;
+}
+
+.split-pane > .split-pane-divider {
+    -fx-background-color: -app-surface;
+    -fx-border-color: -app-border;
+}
+
+.split-pane:vertical > .split-pane-divider {
+    -fx-padding: 20 0 20 0;
+    -fx-border-width: 1 0 1 0;
+}
+
+.split-pane:horizontal > .split-pane-divider {
+    -fx-padding: 0 20 0 20;
+    -fx-border-width: 0 1 0 1;
+}
+
+.split-pane > .split-pane-divider > .vertical-grabber {
+    -fx-background-color: -app-fg-muted;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5;
+    -fx-padding: 5 26 5 26;
+    -fx-shape: null;
+}
+
+.split-pane > .split-pane-divider > .horizontal-grabber {
+    -fx-background-color: -app-fg-muted;
+    -fx-background-insets: 0;
+    -fx-background-radius: 5;
+    -fx-padding: 26 5 26 5;
+    -fx-shape: null;
+}
+
+/* Niveles configurables del ancho/grosor táctil del divisor desde Ajustes */
+.board-split-pane.split-divider-compact:vertical > .split-pane-divider {
+    -fx-padding: 15 0 15 0;
+}
+
+.board-split-pane.split-divider-compact:horizontal > .split-pane-divider {
+    -fx-padding: 0 15 0 15;
+}
+
+.board-split-pane.split-divider-compact > .split-pane-divider > .vertical-grabber {
+    -fx-background-radius: 4;
+    -fx-padding: 4 24 4 24;
+}
+
+.board-split-pane.split-divider-compact > .split-pane-divider > .horizontal-grabber {
+    -fx-background-radius: 4;
+    -fx-padding: 24 4 24 4;
+}
+
+.board-split-pane.split-divider-large:vertical > .split-pane-divider {
+    -fx-padding: 25 0 25 0;
+}
+
+.board-split-pane.split-divider-large:horizontal > .split-pane-divider {
+    -fx-padding: 0 25 0 25;
+}
+
+.board-split-pane.split-divider-large > .split-pane-divider > .vertical-grabber {
+    -fx-background-radius: 6;
+    -fx-padding: 6 28 6 28;
+}
+
+.board-split-pane.split-divider-large > .split-pane-divider > .horizontal-grabber {
+    -fx-background-radius: 6;
+    -fx-padding: 28 6 28 6;
+}

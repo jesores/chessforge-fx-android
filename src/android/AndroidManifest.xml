@@ -1,0 +1,43 @@
+<?xml version='1.0'?>
+<manifest xmlns:android='http://schemas.android.com/apk/res/android' android:versionCode='1' android:versionName='1.0'>
+    <supports-screens android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- Visibilidad de paquetes OEX (Open Exchange) en Android 11+ (API 30+) -->
+    <queries>
+        <intent>
+            <action android:name="intent.chess.provider.ENGINE"/>
+        </intent>
+    </queries>
+
+    <application android:label='chessforge-fx-android'
+                 android:icon="@mipmap/ic_launcher"
+                 android:extractNativeLibs="true">
+        <activity android:name='com.gluonhq.helloandroid.MainActivity'
+                  android:exported="true"
+                  android:configChanges="orientation|keyboardHidden">
+             <intent-filter>
+                <category android:name='android.intent.category.LAUNCHER'/>
+                <action android:name='android.intent.action.MAIN'/>
+             </intent-filter>
+        </activity>
+        <activity android:name='com.gluonhq.helloandroid.PermissionRequestActivity'
+                  android:exported="true"/>
+
+        <!-- Ejecuta OexBridge automáticamente al arrancar la app antes de GraalVM -->
+        <provider android:name="com.gluonhq.helloandroid.OexInitProvider"
+                  android:authorities="io.github.jesores.chessforgefxandroid.oexinit"
+                  android:exported="false"
+                  android:initOrder="100"/>
+
+        <!-- Motor UCI Stockfish 11 integrado como proveedor estándar OEX -->
+        <service android:name="com.gluonhq.helloandroid.BuiltinOexService"
+                 android:exported="true">
+            <intent-filter>
+                <action android:name="intent.chess.provider.ENGINE"/>
+            </intent-filter>
+            <meta-data android:name="chess.provider.engine.enginespec"
+                       android:resource="@xml/builtin_engines"/>
+        </service>
+    </application>
+</manifest>

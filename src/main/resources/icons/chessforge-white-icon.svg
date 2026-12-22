@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Recorte circular para dividir el anillo naranja en dos tonos -->
+    <clipPath id="leftHalf">
+      <rect x="0" y="0" width="256" height="512" />
+    </clipPath>
+    <clipPath id="rightHalf">
+      <rect x="256" y="0" width="256" height="512" />
+    </clipPath>
+  </defs>
+
+  <!-- Casillas tenues del fondo (puedes borrar este bloque <g> si tampoco las quieres) -->
+  <g id="casillas-fondo" fill="#dfe5ec">
+    <rect x="76" y="72" width="90" height="90" rx="10" />
+    <rect x="256" y="72" width="90" height="90" rx="10" />
+    <rect x="346" y="166" width="90" height="90" rx="10" />
+    <rect x="76" y="252" width="90" height="90" rx="10" />
+    <rect x="166" y="346" width="90" height="90" rx="10" />
+    <rect x="346" y="346" width="90" height="90" rx="10" />
+  </g>
+
+  <!-- Círculo exterior naranja (bicolor) -->
+  <circle cx="256" cy="238" r="146" fill="#e66c00" clip-path="url(#leftHalf)" />
+  <circle cx="256" cy="238" r="146" fill="#f5870a" clip-path="url(#rightHalf)" />
+
+  <!-- Círculo interior amarillo dorado -->
+  <circle cx="256" cy="246" r="102" fill="#fbbd18" />
+
+  <!-- Brillo blanco interno derecho detrás de la crin -->
+  <path d="M 296,112 A 130,130 0 0,1 344,242 L 320,242 Z" fill="#ffffff" />
+
+  <!-- Chispas exteriores e interiores -->
+  <rect x="114" y="116" width="24" height="24" rx="4" transform="rotate(-18 126 128)" fill="#fbbd18" />
+  <rect x="354" y="81" width="18" height="18" rx="4" transform="rotate(45 363 90)" fill="#f5870a" />
+  <rect x="380" y="132" width="26" height="26" rx="4" transform="rotate(22 393 145)" fill="#fbbd18" />
+  <circle cx="148" cy="242" r="9" fill="#ffffff" />
+
+  <!-- Caballo: Mitad izquierda blanca -->
+  <path d="M 266,316 
+           L 194,316 
+           L 194,246 
+           L 236,192 
+           L 168,208 
+           L 154,172 
+           L 208,124 
+           L 258,110 
+           L 284,78 
+           L 266,128 Z" fill="#ffffff" />
+
+  <!-- Ojo del caballo -->
+  <polygon points="221,152 242,143 234,165" fill="#e66c00" />
+
+  <!-- Caballo: Mitad derecha y crin en azul acero -->
+  <path d="M 284,78 
+           L 305,118 
+           L 335,138 
+           L 320,165 
+           L 348,192 
+           L 328,222 
+           L 352,250 
+           L 328,316 
+           L 266,316 
+           L 266,128 Z" fill="#8c9eb0" />
+
+  <!-- Línea naranja incandescente sobre el yunque -->
+  <rect x="166" y="314" width="188" height="8" rx="4" fill="#f5800a" />
+
+  <!-- Yunque: Cuerno izquierdo y anillo separador -->
+  <path d="M 166,325 L 86,328 C 105,348 135,362 166,368 Z" fill="#8c9eb0" />
+  <rect x="166" y="324" width="14" height="44" fill="#cbd5e1" />
+  <rect x="180" y="324" width="4" height="44" fill="#435261" />
+
+  <!-- Yunque: Mitad izquierda del cuerpo -->
+  <path d="M 184,323 
+           L 256,323 
+           L 256,440 
+           L 146,440 
+           L 146,412 
+           L 188,396 
+           L 196,368 
+           L 184,368 Z" fill="#556575" />
+
+  <!-- Yunque: Mitad derecha del cuerpo -->
+  <path d="M 256,323 
+           L 406,320 
+           L 406,354 
+           C 392,364 374,368 355,368 
+           L 316,368 
+           L 324,396 
+           L 366,412 
+           L 366,440 
+           L 256,440 Z" fill="#435261" />
+
+  <!-- Trapecio naranja central del yunque -->
+  <polygon points="235,355 277,355 267,395 245,395" fill="#f5870a" />
+</svg>
