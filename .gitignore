@@ -37,4 +37,6 @@ nb-configuration.xml
 *.swp
 *.tmp
 .DS_Store
+AGENTS.md
+notas.txt
 Thumbs.db
